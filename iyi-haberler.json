@@ -2,165 +2,133 @@
   "tr": [
     {
       "region": "world",
-      "headline": "Otomatik makineyle dünyanın her yerinden gönüllü olun: Tulsa'daki evsizlere uzaktan yardım eli",
-      "summary": "ABD'nin Oklahoma eyaletindeki BeHeard Movement, dünyanın neresinde olursa olsun herkesin görüntülü görüşmeyle gönüllü olup makineden battaniye, yemek ve mama dağıtmasını sağlayan bir kiosk kurdu. İlk makine Tulsa'da şimdiden 133 kez kullanıldı.",
+      "headline": "Alaska'da 200 bin mors için eşsiz bir sığınak sonsuza dek koruma altında",
+      "summary": "Point Lay kıyısındaki bariyer adaları ve Kasegaluk Lagünü, 47 bin dönümlük (74 mil kare) bir koruma alanının parçası oldu. Kuzey Amerika'daki en büyük Pasifik mors sürülerine ev sahipliği yapan bölge artık sanayi gelişiminden korunacak.",
       "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-      "date": "2026-11-27"
+      "url": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
+      "date": "2026-11-23"
     },
     {
       "region": "world",
-      "headline": "Dünyanın en nadir balıklarından Devils Hole pupfish'in sayısı bir yılda ikiye katlandı",
-      "summary": "ABD Ulusal Park Servisi, Death Valley'deki tek bir mağarada yaşayan türden 10 Ekim sayımında 137 birey gördü; 2025 sonbaharında bu sayı 69'du. Yetkililer artışı, doğaya bırakılan 72 yavru balığa ve destek beslemeye bağlıyor, tehlikenin sürdüğünü de belirtiyor.",
-      "source": "ABD Ulusal Park Servisi",
-      "url": "https://www.nps.gov/deva/learn/news/rare-devils-hole-pupfish-count-more-than-doubles-since-fall-2025.htm",
+      "headline": "75 yıl sonra bir ilk: kākāpō papağanlarının sayısı 300'ü aştı",
+      "summary": "Yeni Zelanda'da nesli kritik tehlikedeki kākāpōlar, rimu ağaçlarının bol meyve vermesiyle gelen rekor üreme sezonunda 90 yavru kazandı ve toplam sayı 325'e çıktı. Bu, kurtarma çalışmalarının başlamasından bu yana en yüksek rakam.",
+      "source": "Halk TV",
+      "url": "https://halktv.com.tr/yasam/75-yil-sonra-ilk-kez-oldu-sayilari-300u-gecti-1052476h",
+      "date": "2026-09-01"
+    },
+    {
+      "region": "tr",
+      "headline": "Japon ustalar Kastamonu'daki köy okulunun zeminini ısıttı",
+      "summary": "Japon bir belgesel ekibiyle gelen 4 marangoz ve 2 taş ustası, Cide'nin Çakırlı köyündeki 1966 yapımı ilkokula 3 günde yerden ısıtma sistemi kurdu. Köy okulunun çocukları bu kış daha sıcak bir sınıfta ders görecek.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/yasam/japon-ustalar-kastamonudaki-bir-koy-okulunun-yerden-isitma-sistemini-yapti/4133074",
+      "date": "2026-11-21"
+    },
+    {
+      "region": "world",
+      "headline": "Zimbabve'de 'topluluk koruyucuları' aslan–insan çatışmasını yüzde 98 azalttı",
+      "summary": "Nyaminyami bölgesinin iki bölgesinde yerel gençlerin eğitilmesiyle başlayan model, beş yılda çatışma olaylarını yüzde 98 düşürdü; Mbire ve Binga'da düşüş yüzde 53. Çiftçiler hayvanlarını daha güvende tutuyor, aslanlar da misilleme öldürmelerinden daha az zarar görüyor.",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/podcast/2026/11/in-zimbabwe-trusted-local-guardians-help-communities-coexist-with-lions/",
+      "date": "2026-11-17"
+    },
+    {
+      "region": "world",
+      "headline": "Kenya'da beş yaş altı çocuk ölümleri düşüşünü sürdürdü: 1.000 doğumda 37",
+      "summary": "2025/2026 Kenya Mini Demografi ve Sağlık Araştırması'na göre beş yaş altı ölüm oranı, 2022'deki 41'den 37'ye geriledi; bebek ölümleri de 32'den 30'a indi. Daha yapılacak çok iş var ama gidişat doğru yönde.",
+      "source": "Capital FM",
+      "url": "https://capitalfm.africa/kenya-under-five-mortality-rate-drops-to-37-deaths-per-1000-live-births-knbs/",
       "date": "2026-11-03"
     },
     {
       "region": "tr",
-      "headline": "Birecik'te koruma altındaki kelaynak ailesine bu yıl 66 yavru katıldı",
-      "summary": "Dünyada geriye yalnızca iki popülasyonu kalan nesli tükenme tehlikesindeki kelaynaklardan 2026'da Şanlıurfa'nın Birecik ilçesinde 66 yavru dünyaya geldi. İstasyondaki toplam kelaynak sayısı 334'e ulaştı.",
-      "source": "Anadolu Ajansı / CNN Türk",
-      "url": "https://www.cnnturk.com/yerel-haberler/sanliurfa/sanliurfada-koruma-altindaki-kelaynak-ailesine-66-yeni-uye-katildi-3436647",
-      "date": "2026-06-29"
+      "headline": "Türkiye, ormanlarını en çok artıran ülkeler arasında: Avrupa'da birinci, dünyada dördüncü",
+      "summary": "BM verilerine göre Türkiye son on yılda orman alanını yılda ortalama 118 bin hektar artırdı. Bu artış, Türkiye'yi Avrupa'nın bir numarası ve dünyanın dördüncü ülkesi yaptı.",
+      "source": "Yeni Şafak (AA)",
+      "url": "https://en.yenisafak.com/turkiye/turkiye-ranks-first-in-europe-fourth-globally-in-forest-area-increase-3711728",
+      "date": "2025-12-11"
     },
     {
       "region": "world",
-      "headline": "Eritre trahomu yendi: DSÖ, ülkenin körlüğe yol açan hastalığı ortadan kaldırdığını doğruladı",
-      "summary": "Dünya Sağlık Örgütü, Eritre'nin trahomu halk sağlığı sorunu olmaktan çıkardığını onayladı; ülke Afrika'da bu başarıya ulaşan 11., dünyada ise 34. ülke oldu. Trahomdan etkilenme riski altındaki insan sayısı 2002'de yaklaşık 1,5 milyardan 2025 Kasım'ında 100 milyonun altına indi.",
-      "source": "Dünya Sağlık Örgütü (WHO)",
-      "url": "https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone",
-      "date": "2026-11-16"
-    },
-    {
-      "region": "world",
-      "headline": "Teksas'ta yaklaşık 1000 kişi karşılıksız çiftçilik yapıyor, hasat gençlerin üniversite bursu oluyor",
-      "summary": "Gruver kasabasında halk, okul bölgesine miras kalan 640 dönümlük araziyi 15 yıldır ücretsiz ekiyor; her hasat yaklaşık 400 bin dolar getiriyor. Bugüne dek 3 milyon dolarlık burs dağıtıldı, ilk on yılda 48 genç ailesinden üniversiteye giden ilk kişi oldu.",
+      "headline": "Mikronezya'da okul ücreti hindistan cevizi ile ödeniyor",
+      "summary": "Yap Adası'ndaki Faith Christian Academy, ailelerin yükünü hafifletmek için ücreti hindistan cevizi olarak kabul ediyor. Toplanan cevizler adanın bir zamanların gözde hindistan cevizi yağı sektörünü yeniden canlandırmak için kullanılıyor.",
       "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+      "url": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
+      "date": "2026-11-24"
+    },
+    {
+      "region": "world",
+      "headline": "37 yıldır binlerce kişiye Şükran Günü yemeği veren Texaslı kadına kasaba yeni araba hediye etti",
+      "summary": "Gloria Kennard 1988'den beri her Şükran Günü 2 bini aşkın kişiye yemek pişiriyor. Bu yıl kasaba halkı 27 binden fazla dolar toplayıp ona yeni bir araba hediye etti.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/town-rewards-a-woman-whose-thanksgiving-meal-feeds-thousands-with-a-new-car/",
       "date": "2026-11-26"
-    },
-    {
-      "region": "tr",
-      "headline": "Antalya'da yarım asır sonra öğretmen-öğrenci buluşması: \"Dünyanın en mutlu öğretmeniyim\"",
-      "summary": "Serik'te Gedikköy İlkokulu'nun eski öğrencileri, Öğretmenler Günü'nde 74 yaşındaki öğretmenleriyle yıllar sonra bir araya geldi. Ona eski defterini ve sınıf fotoğraflarını hediye eden öğrencilerine öğretmeni gözyaşlarıyla sarıldı.",
-      "source": "Antalya Hürses (DHA)",
-      "url": "https://www.antalyahurses.com/emekli-ogretmen-ile-ogrencilerinin-yarim-asir-sonra-duygulandiran-bulusmasi/561953",
-      "date": "2026-11-24"
-    },
-    {
-      "region": "world",
-      "headline": "Brezilya'da sivrisinek denemesi: çocuklarda dang, Zika ve chikungunya riski %68 düştü",
-      "summary": "Belo Horizonte'de 4 yıl süren denemede Wolbachia bakterisi taşıyan sivrisinekler doğaya salındı; bu bakteri sivrisineğin virüs bulaştırmasını engelliyor. Okul çocuklarında bu hastalıkların riski %68 azaldı, üstelik deneme Brezilya'nın kayıtlı en büyük dang salgınıyla aynı döneme denk geldi.",
-      "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
-      "date": "2026-11-24"
-    },
-    {
-      "region": "tr",
-      "headline": "Muş'ta tek öğrencili köy okulunda Öğretmenler Günü: Öğrenci, öğretmenine tavuk hediye etti",
-      "summary": "Kıryaka köyündeki okulun tek öğrencisi Seyit Zekeriya, annesinin bakımını yaptığı tavuklardan birini öğretmeni Gizem Uyanık'a hediye etti. Uyanık her sabah sobayı yakıp sınıfı ısıtıyor, teneffüste de öğrencisinin oyun arkadaşı oluyor.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/gundem/mustaki-koy-okulunda-duygulandiran-24-kasim-bir-ogretmen-bir-ogrenci-ve-bir-tavuk-haberler-3929621",
-      "date": "2026-11-24"
-    },
-    {
-      "region": "world",
-      "headline": "13 yıl önce doğadan tamamen silinen Noel Adası kertenkelesi 500'den fazla bireyle yeniden doğada",
-      "summary": "Avustralya'da 2013'te doğal yaşamdan tamamen kaybolan Mavi Kuyruklu Noel Adası Kertenkelesi'nden 500'den fazla birey, 13 yıl sonra Horsburgh Adası'na bırakıldı. Yıllarca süren üretim ve kurtarma çalışmaları sonunda tür yeniden doğada yaşıyor.",
-      "source": "Yeni Birlik",
-      "url": "https://www.gazetebirlik.com/yasam/2013te-dogada-tamamen-silinmisti-13-yil-sonra-tarihi-donus/1123483",
-      "date": "2026-11-20"
-    },
-    {
-      "region": "world",
-      "headline": "Ozon tabakası iyileşmeye devam ediyor: 2025'in ozon deliği onlarca yılın en küçüklerinden biri",
-      "summary": "Dünya Meteoroloji Örgütü'ne göre 2025'teki Antarktika ozon deliği, 1992'den bu yana en küçük dördüncü-beşinci delik oldu. Hem derinliği hem genişliği üst üste ikinci yıl 1990-2010 ortalamasının belirgin biçimde altında kaldı; WMO bunu ozon tabakasını korumak için atılan uluslararası adımların başarısı olarak gösteriyor.",
-      "source": "WMO",
-      "url": "https://wmo.int/media/news/wmo-bulletin-shows-successes-and-challenges-ozone-layer-recovery",
-      "date": "2026-09-16"
     }
   ],
   "en": [
     {
       "region": "world",
-      "headline": "A vending machine lets anyone, anywhere volunteer to hand out aid to homeless neighbors in Tulsa",
-      "summary": "The BeHeard Movement in Oklahoma built a kiosk where volunteers anywhere in the world can join a video call and give out blankets, meals and pet food. The first machine in Tulsa has already been used 133 times.",
+      "headline": "A one-of-a-kind refuge for 200,000 walrus is protected forever in Alaska",
+      "summary": "The Point Lay barrier islands and Kasegaluk Lagoon are now part of a 47,000-acre (74 sq mi) protected area. Home to North America's largest concentrations of Pacific walrus, the region will be shielded from industrial development.",
       "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-      "date": "2026-11-27"
+      "url": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
+      "date": "2026-11-23"
     },
     {
       "region": "world",
-      "headline": "One of the world's rarest fish, the Devils Hole pupfish, has more than doubled in a year",
-      "summary": "The US National Park Service counted 137 fish in an Oct. 10 survey of the single cavern in Death Valley where the species lives, up from 69 in fall 2025. Officials credit 72 captive-raised fish released and supplemental feeding, and note the species remains vulnerable.",
-      "source": "US National Park Service",
-      "url": "https://www.nps.gov/deva/learn/news/rare-devils-hole-pupfish-count-more-than-doubles-since-fall-2025.htm",
+      "headline": "First time in 75 years: kākāpō parrots top 300",
+      "summary": "In New Zealand, the critically endangered kākāpō gained 90 chicks in a record breeding season triggered by a bumper rimu fruiting, lifting the total to 325 — the highest since the rescue effort began.",
+      "source": "Halk TV",
+      "url": "https://halktv.com.tr/yasam/75-yil-sonra-ilk-kez-oldu-sayilari-300u-gecti-1052476h",
+      "date": "2026-09-01"
+    },
+    {
+      "region": "tr",
+      "headline": "Japanese craftsmen install floor heating in a Kastamonu village school",
+      "summary": "Four carpenters and two stonemasons who came to Türkiye with a Japanese documentary crew fitted underfloor heating into the 1966-built primary school in Çakırlı village, Cide, in just three days. The village children will study in a warmer classroom this winter.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/yasam/japon-ustalar-kastamonudaki-bir-koy-okulunun-yerden-isitma-sistemini-yapti/4133074",
+      "date": "2026-11-21"
+    },
+    {
+      "region": "world",
+      "headline": "In Zimbabwe, 'community guardians' cut lion–human conflict by 98%",
+      "summary": "A model that trains local young people as guardians cut conflict incidents by 98% in two wards of Nyaminyami over five years, and by 53% across Mbire and Binga. Livestock are better protected and lions face fewer retaliatory killings.",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/podcast/2026/11/in-zimbabwe-trusted-local-guardians-help-communities-coexist-with-lions/",
+      "date": "2026-11-17"
+    },
+    {
+      "region": "world",
+      "headline": "Kenya's under-five child deaths keep falling: 37 per 1,000 births",
+      "summary": "The 2025/2026 Kenya Mini Demographic and Health Survey shows under-five mortality down from 41 in 2022 to 37 per 1,000 live births, and infant mortality from 32 to 30. Much remains to be done, but the trend is heading the right way.",
+      "source": "Capital FM",
+      "url": "https://capitalfm.africa/kenya-under-five-mortality-rate-drops-to-37-deaths-per-1000-live-births-knbs/",
       "date": "2026-11-03"
     },
     {
       "region": "tr",
-      "headline": "66 northern bald ibis chicks join the protected flock in Birecik this year",
-      "summary": "Of the world's only two remaining populations of the endangered northern bald ibis, the one in Türkiye added 66 chicks in 2026 at the Birecik station in Şanlıurfa. The number of birds in the station's care has reached 334.",
-      "source": "Anadolu Agency / CNN Türk",
-      "url": "https://www.cnnturk.com/yerel-haberler/sanliurfa/sanliurfada-koruma-altindaki-kelaynak-ailesine-66-yeni-uye-katildi-3436647",
-      "date": "2026-06-29"
+      "headline": "Türkiye ranks first in Europe and fourth globally in forest area increase",
+      "summary": "According to UN data, Türkiye has expanded its forests by an average of 118,000 hectares a year over the past decade, making it Europe's leader and the world's fourth-largest gainer.",
+      "source": "Yeni Şafak (AA)",
+      "url": "https://en.yenisafak.com/turkiye/turkiye-ranks-first-in-europe-fourth-globally-in-forest-area-increase-3711728",
+      "date": "2025-12-11"
     },
     {
       "region": "world",
-      "headline": "Eritrea beats trachoma: WHO confirms the blinding disease is eliminated as a public health problem",
-      "summary": "The World Health Organization validated Eritrea as the 11th country in Africa and the 34th worldwide to eliminate trachoma as a public health problem. Globally, the number of people needing trachoma interventions fell from about 1.5 billion in 2002 to under 100 million by November 2025.",
-      "source": "World Health Organization (WHO)",
-      "url": "https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone",
-      "date": "2026-11-16"
-    },
-    {
-      "region": "world",
-      "headline": "Nearly 1,000 Texans farm for free so local teens can go to college",
-      "summary": "In Gruver, residents have worked a 640-acre plot left to the school district for 15 years without pay, and each harvest brings in about $400,000. It has funded $3 million in scholarships, and in the first decade 48 students became the first in their families to attend university.",
+      "headline": "In Micronesia, school tuition is paid in coconuts",
+      "summary": "Faith Christian Academy on Yap Island accepts coconuts in place of tuition to ease the burden on families, and uses them to rebuild the island's once-thriving coconut oil industry.",
       "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+      "url": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
+      "date": "2026-11-24"
+    },
+    {
+      "region": "world",
+      "headline": "Texas town gives a new car to the woman who feeds thousands every Thanksgiving",
+      "summary": "Gloria Kennard has cooked Thanksgiving dinner for more than 2,000 people every year since 1988. This year her community raised over $27,000 to give her a new car.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/town-rewards-a-woman-whose-thanksgiving-meal-feeds-thousands-with-a-new-car/",
       "date": "2026-11-26"
-    },
-    {
-      "region": "tr",
-      "headline": "Half a century later, Antalya pupils reunite with their teacher: \"I'm the happiest teacher in the world\"",
-      "summary": "On Teachers' Day in Serik, former pupils of Gedikköy Primary School met their 74-year-old teacher again after many years. They gave her her old notebook and class photos, and she hugged them in tears.",
-      "source": "Antalya Hürses (DHA)",
-      "url": "https://www.antalyahurses.com/emekli-ogretmen-ile-ogrencilerinin-yarim-asir-sonra-duygulandiran-bulusmasi/561953",
-      "date": "2026-11-24"
-    },
-    {
-      "region": "world",
-      "headline": "Brazil mosquito trial: schoolchildren's risk of dengue, Zika and chikungunya fell 68%",
-      "summary": "In a 4-year trial in Belo Horizonte, mosquitoes carrying Wolbachia bacteria, which stops them from spreading viruses, were released across the city. Schoolchildren's risk of these diseases fell 68%, even though the trial overlapped with Brazil's largest recorded dengue outbreak.",
-      "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
-      "date": "2026-11-24"
-    },
-    {
-      "region": "tr",
-      "headline": "A one-pupil village school in Muş: a student gave his teacher a hen for Teachers' Day",
-      "summary": "Seyit Zekeriya, the only student at the village school in Kıryaka, gave his teacher Gizem Uyanık one of the hens his mother looks after. Uyanık lights the stove every morning to warm the classroom and plays with him at break.",
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/gundem/mustaki-koy-okulunda-duygulandiran-24-kasim-bir-ogretmen-bir-ogrenci-ve-bir-tavuk-haberler-3929621",
-      "date": "2026-11-24"
-    },
-    {
-      "region": "world",
-      "headline": "A lizard wiped out in the wild in 2013 is back: 500+ released on an Australian island",
-      "summary": "More than 500 Christmas Island blue-tailed skinks, a species that vanished from the wild in 2013, were released on Horsburgh Island after 13 years. Years of breeding and rescue work have put the species back in its natural habitat.",
-      "source": "Yeni Birlik",
-      "url": "https://www.gazetebirlik.com/yasam/2013te-dogada-tamamen-silinmisti-13-yil-sonra-tarihi-donus/1123483",
-      "date": "2026-11-20"
-    },
-    {
-      "region": "world",
-      "headline": "The ozone layer keeps healing: the 2025 ozone hole was among the smallest in decades",
-      "summary": "The WMO says the 2025 Antarctic ozone hole was the fourth or fifth smallest since 1992. Both its depth and its extent were well below the 1990-2010 average for the second year running, which WMO credits to international action to protect the ozone layer.",
-      "source": "WMO",
-      "url": "https://wmo.int/media/news/wmo-bulletin-shows-successes-and-challenges-ozone-layer-recovery",
-      "date": "2026-09-16"
     }
   ]
 }
