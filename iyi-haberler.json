@@ -1,117 +1,117 @@
 {
   "tr": [
     {
+      "region": "world",
+      "headline": "Kızamık ölümleri tarihin en düşük seviyesinde",
+      "summary": "DSÖ raporuna göre kızamık ölümleri 2000'den bu yana %91 azaldı; 2025'te tahminen 72 bin kişi bu hastalıktan hayatını kaybetti. Aşılamanın 2000'den beri 60 milyondan fazla hayat kurtardığı belirtiliyor.",
+      "source": "Dünya Sağlık Örgütü (WHO)",
+      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "date": "2026-11-27"
+    },
+    {
+      "region": "world",
+      "headline": "Namibya, körlüğe yol açan trahomu halk sağlığı sorunu olmaktan çıkardı",
+      "summary": "DSÖ, Namibya'yı trahomu halk sağlığı sorunu olarak ortadan kaldıran 35. ülke olarak doğruladı. Dünyada trahom müdahalesi gereken nüfus 2002'deki yaklaşık 1,5 milyardan 100 milyonun altına indi.",
+      "source": "DSÖ Afrika Bölge Ofisi",
+      "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+      "date": "2026-12-02"
+    },
+    {
+      "region": "world",
+      "headline": "Dünyanın en tehdit altındaki kuşu için yeni umut: 4 yavru",
+      "summary": "Fatu Hiva monarkı, Fransız Polinezyası'nda yürütülen koruma programının getirdiği 4 yavruyla 22 kuşa ulaştı. Doğadaki sayı iki yılda %37 arttı; ekip kuşları yeniden doğaya salmayı hedefliyor.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
+      "date": "2026-12-05"
+    },
+    {
       "region": "tr",
-      "headline": "Sivas'ta Anadolu parsı kameraya yansıdı",
-      "summary": "Türkiye'de uzun yıllar neslinin tükendiği sanılan Anadolu parsı, Divriği'de bir şantiyenin güvenlik kamerasında görüntülendi. Doğa Koruma ve Milli Parklar ilk incelemede hayvanın Anadolu parsı olduğunu değerlendirdi; bölgeye ek fotokapanlar kuruldu.",
+      "headline": "Yaralı bulunup kurtarılan caretta 'Tuba' 16 ayda 15 bin km yüzdü",
+      "summary": "2019'da Muğla'da yaralı bulunan Tuba, tedavi edilip denize bırakıldı ve bugün uydu vericisiyle izleniyor. Son 16 ayda yaklaşık 15 bin kilometre yol kat etti.",
       "source": "Habertürk",
-      "url": "https://www.haberturk.com/yasam/sivas-ta-anadolu-parsi-goruldu-3932362",
-      "date": "2026-12-04"
-    },
-    {
-      "region": "world",
-      "headline": "Domuz böbreğiyle bir yıl: hasta hâlâ diyalizsiz",
-      "summary": "New Hampshire'dan 58 yaşındaki bir kadın, genetiği değiştirilmiş domuz böbreği nakliyle bir yılı geride bıraktı; böbrek hâlâ çalışıyor. Doktorlar yöntemin deneysel olduğunu ve bunun tek bir hastanın sonucu olduğunu vurguluyor.",
-      "source": "HealthDay",
-      "url": "https://www.powershealth.org/about-us/newsroom/health-library/2026/11/23/im-amazed-every-day-woman-marks-one-year-with-a-pig-kidney",
-      "date": "2026-11-23"
-    },
-    {
-      "region": "world",
-      "headline": "79 yaşındaki kuryeye internetten 119 bin dolardan fazla destek",
-      "summary": "Şükran Günü'nde bastonuyla merdiven çıkan yaşlı kuryeyi gören bir kadın, bahşişini artırıp videoyu paylaştı. Video yaklaşık 8 milyon kez izlendi, 4 binden fazla kişi bağış yaptı ve adam artık haftanın yedi günü çalışmak zorunda değil.",
-      "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/79-year-old-doordash-driver-115k-fundraiser/",
-      "date": "2026-12-03"
+      "url": "https://www.haberturk.com/yasam/caretta-caretta-tuba-16-ayda-15-bin-kilometre-katetti-3931399",
+      "date": "2026-12-01"
     },
     {
       "region": "tr",
-      "headline": "Malatya'da öğretmen, boğulma tehlikesi geçiren öğrencisini kurtardı",
-      "summary": "Battalgazi Özel Eğitim Uygulama Okulu'nda bir öğrencinin solunum yolu tıkandı. Öğretmen hemen Heimlich manevrası uyguladı, öğrencinin nefesi açıldı; anlar okulun güvenlik kamerasına yansıdı.",
-      "source": "Malatya Haberi",
-      "url": "https://malatyahaberi.com/ogretmenin-ogrenciyi-kurtardigi-anlar-kamerada/",
-      "date": "2026-12-04"
+      "headline": "Muş'ta kanadı kırık leyleğe 'Lale' adını verip soba başında baktı",
+      "summary": "Kıyık köyünde Mehmet Şah Güler, kazların arasında kanadı kırık bir leylek buldu; ona Lale adını verip evinde ısıttı ve besledi. Ardından Doğa Koruma ekiplerine haber verdi, leylek tedavi için alındı.",
+      "source": "Habertürk (AA)",
+      "url": "https://www.haberturk.com/yasam/kanadi-kirik-leylege-evinde-lale-adini-verip-bakti-3931220",
+      "date": "2026-11-30"
     },
     {
       "region": "world",
-      "headline": "Çin'in mangrovları genişledi, kuş türleri 148'den 397'ye çıktı",
-      "summary": "Uydu görüntülerine göre Çin'in mangrov ormanları 1998'de yaklaşık 26 bin dönümden 2020'de yaklaşık 70 bin dönüme çıktı. Aynı dönemde bu ormanlarda kaydedilen kuş türü sayısı 148'den 397'ye yükseldi.",
-      "source": "Yale Environment 360",
-      "url": "https://e360.yale.edu/digest/china-mangrove-restoration-bird-species",
-      "date": "2026-11-03"
+      "headline": "Guyana, anneden bebeğe HIV ve sifiliz geçişini ortadan kaldırdı",
+      "summary": "DSÖ, Guyana'nın anneden bebeğe HIV ve sifiliz bulaşmasını halk sağlığı sorunu olmaktan çıkardığını doğruladı. Duyuru 1 Aralık Dünya AIDS Günü'ne denk geldi.",
+      "source": "PAHO / DSÖ",
+      "url": "https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis",
+      "date": "2026-12-01"
     },
     {
       "region": "world",
-      "headline": "Eski golf sahası, sulak alana dönüşüyor",
-      "summary": "Massachusetts'te 2020'ye kadar işletilen 105 dönümlük bir golf sahası, 2,8 milyon doların üzerinde devlet desteğiyle yeniden sulak alana çevriliyor. Derenin eski yatağı açılıyor, 7 binden fazla ağaç ve çalı dikilecek.",
+      "headline": "Sınıftan 'kaçan' zencefilli kurabiye adam için dünyanın dört yanından mektup yağdı",
+      "summary": "Missouri'de bir anaokulu sınıfının kurabiye adamı Jerry 'kaçtı' ve sınıfa yazılan yaklaşık 50 mektupla Norveç'ten Alaska'ya uzanan yolculuğunu anlattı. Mektuplar hâlâ geliyor.",
       "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/massachusetts-golf-course-is-becoming-a-wetland-wonderland-with-2-8-million-for-rewilding/",
-      "date": "2026-12-03"
-    },
-    {
-      "region": "world",
-      "headline": "Cincinnati'nin mahalle bahçeleri her yıl yaklaşık 10 bin pound bedava meyve veriyor",
-      "summary": "Gönüllülerin kurduğu 40'tan fazla küçük meyve bahçesi, kamu alanlarında ve boş arsalarda yetişiyor. Bahçeler yürüme mesafesinde olacak şekilde seçilmiş ve toplanmayan meyve gıda bankalarına gidebiliyor.",
-      "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents/",
+      "url": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
       "date": "2026-12-04"
     }
   ],
   "en": [
     {
+      "region": "world",
+      "headline": "Measles deaths fall to a historic low",
+      "summary": "The WHO reports that measles deaths have dropped 91% since 2000, with an estimated 72,000 deaths in 2025. Measles vaccination is credited with saving more than 60 million lives since 2000.",
+      "source": "World Health Organization (WHO)",
+      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "date": "2026-11-27"
+    },
+    {
+      "region": "world",
+      "headline": "Namibia eliminates blinding trachoma as a public health problem",
+      "summary": "The WHO has validated Namibia as the 35th country to eliminate trachoma as a public health problem. Worldwide, the population needing trachoma interventions fell from about 1.5 billion in 2002 to below 100 million.",
+      "source": "WHO Regional Office for Africa",
+      "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+      "date": "2026-12-02"
+    },
+    {
+      "region": "world",
+      "headline": "New hope for the world's most threatened bird: 4 chicks",
+      "summary": "Four new chicks lift the Fatu Hiva monarch to 22 birds thanks to a conservation program in French Polynesia. The wild population has grown 37% in two years, and the team aims to reintroduce the birds to the wild.",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
+      "date": "2026-12-05"
+    },
+    {
       "region": "tr",
-      "headline": "An Anatolian leopard is caught on camera in Sivas",
-      "summary": "A security camera at a construction site in Divriği filmed an animal long thought extinct in Türkiye. In a first review, the national parks authority assessed it as an Anatolian leopard and added extra camera traps in the area.",
+      "headline": "Rescued loggerhead 'Tuba' swims 15,000 km in 16 months",
+      "summary": "Found injured in Muğla in 2019, Tuba was treated and released, and is now tracked by satellite. She has covered about 15,000 km over the last 16 months.",
       "source": "Habertürk",
-      "url": "https://www.haberturk.com/yasam/sivas-ta-anadolu-parsi-goruldu-3932362",
-      "date": "2026-12-04"
-    },
-    {
-      "region": "world",
-      "headline": "One year with a pig kidney, and still off dialysis",
-      "summary": "A 58-year-old woman from New Hampshire has passed a year with a gene-edited pig kidney that is still working. Doctors stress the approach is experimental and this is one patient's result.",
-      "source": "HealthDay",
-      "url": "https://www.powershealth.org/about-us/newsroom/health-library/2026/11/23/im-amazed-every-day-woman-marks-one-year-with-a-pig-kidney",
-      "date": "2026-11-23"
-    },
-    {
-      "region": "world",
-      "headline": "Internet raises over $119,000 for a 79-year-old delivery driver",
-      "summary": "A woman saw an elderly driver climbing her stairs with a cane on Thanksgiving, boosted his tip and shared the video. More than 4,000 donors chipped in, and he no longer has to work seven days a week.",
-      "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/79-year-old-doordash-driver-115k-fundraiser/",
-      "date": "2026-12-03"
+      "url": "https://www.haberturk.com/yasam/caretta-caretta-tuba-16-ayda-15-bin-kilometre-katetti-3931399",
+      "date": "2026-12-01"
     },
     {
       "region": "tr",
-      "headline": "A teacher in Malatya saves a choking student",
-      "summary": "At a special-education school in Battalgazi, a student's airway became blocked. The teacher quickly performed the Heimlich maneuver and cleared it, and the moment was caught on the school's security camera.",
-      "source": "Malatya Haberi",
-      "url": "https://malatyahaberi.com/ogretmenin-ogrenciyi-kurtardigi-anlar-kamerada/",
-      "date": "2026-12-04"
+      "headline": "Muş man names injured stork 'Lale' and warms her by the stove",
+      "summary": "In Kıyık village, Mehmet Şah Güler found a stork with a broken wing among his geese, named her Lale and kept her warm and fed at home. He then called the nature conservation team, who took her for treatment.",
+      "source": "Habertürk (AA)",
+      "url": "https://www.haberturk.com/yasam/kanadi-kirik-leylege-evinde-lale-adini-verip-bakti-3931220",
+      "date": "2026-11-30"
     },
     {
       "region": "world",
-      "headline": "China's mangroves have grown, and bird species rose from 148 to 397",
-      "summary": "Satellite imagery shows China's mangroves grew from about 26,000 acres in 1998 to roughly 70,000 by 2020. Over the same period, bird species recorded in them climbed from 148 to 397.",
-      "source": "Yale Environment 360",
-      "url": "https://e360.yale.edu/digest/china-mangrove-restoration-bird-species",
-      "date": "2026-11-03"
+      "headline": "Guyana eliminates mother-to-child transmission of HIV and syphilis",
+      "summary": "The WHO has validated that Guyana eliminated mother-to-child transmission of HIV and syphilis as a public health problem. The announcement came on World AIDS Day, 1 December.",
+      "source": "PAHO / WHO",
+      "url": "https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis",
+      "date": "2026-12-01"
     },
     {
       "region": "world",
-      "headline": "A former golf course is becoming a wetland",
-      "summary": "A 105-acre Massachusetts golf course that closed in 2020 is being restored to wetland with over $2.8 million in state funding. The stream is being reopened to its floodplain and more than 7,000 trees and shrubs are planned.",
+      "headline": "Runaway classroom gingerbread man sparks letters from around the world",
+      "summary": "A Missouri kindergarten class's gingerbread man, Jerry, 'escaped', and about 50 letters have arrived describing his travels from Norway to Alaska. More are still coming in.",
       "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/massachusetts-golf-course-is-becoming-a-wetland-wonderland-with-2-8-million-for-rewilding/",
-      "date": "2026-12-03"
-    },
-    {
-      "region": "world",
-      "headline": "Cincinnati's neighborhood orchards give out about 10,000 pounds of free fruit a year",
-      "summary": "More than 40 small volunteer-run orchards grow on public land and vacant lots, placed within walking distance of residents. Unharvested fruit can go to local food banks.",
-      "source": "Good News Network",
-      "url": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents/",
+      "url": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
       "date": "2026-12-04"
     }
   ]
