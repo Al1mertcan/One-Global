@@ -119,12 +119,11 @@
       </section>
 
       <section class="mt-6">
-        <p class="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground" data-i18n="planCurrencyLabel">Para birimini seç</p>
-        <select id="currency-select" class="w-full rounded-theme border border-primary/40 bg-primary/10 px-3 py-3 text-sm font-bold text-primary"></select>
-        <p class="mt-2 flex items-center gap-1.5 text-[11px] text-muted-foreground">
+        <p class="flex items-center gap-1.5 text-[11px] leading-5 text-muted-foreground">
           <iconify-icon icon="lucide:map-pin" class="text-sm text-primary"></iconify-icon>
-          <span data-i18n="planCurrencyAuto">Yerel para birimini otomatik seçtik — istersen değiştirebilirsin.</span>
+          <span><span data-i18n="planCurrencyFixed">Ödeme, bulunduğun ülkenin para biriminden yapılır:</span> <strong id="currency-label" class="text-foreground"></strong></span>
         </p>
+        <select id="currency-select" class="hidden" style="display:none" disabled aria-hidden="true" tabindex="-1"></select>
       </section>
 
       <section class="mt-6" aria-labelledby="plan-pick-title">
@@ -230,9 +229,18 @@
           opt.textContent = c.symbol + price + ' — ' + c.code + ' (' + c.name + ')';
           select.appendChild(opt);
         }
-        var guessed = api.guess();
-        select.value = guessed;
-        updatePreview();
+        function apply(code) {
+          if (!select.querySelector('option[value="' + code + '"]')) code = 'USD';
+          select.value = code;
+          var lab = document.getElementById('currency-label'); if (lab) lab.textContent = code;
+          updatePreview();
+        }
+        apply(api.guess());
+        // Gerçek para birimini sunucu, isteğin geldiği ülkeden belirler (kullanıcı değiştiremez).
+        try {
+          fetch('/api/create-checkout-session', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (j) { if (j && typeof j.currency === 'string') apply(j.currency); }).catch(function () {});
+        } catch (e) {}
       }
       function updatePreview() {
         var api = global_ONE_CURRENCIES();
@@ -280,7 +288,7 @@
         fetch('/api/create-checkout-session', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ id: getSubId(), currency: select ? select.value : 'USD', plan: window.__plan === 'pro' ? 'pro' : 'basic' }),
+          body: JSON.stringify({ id: getSubId(), plan: window.__plan === 'pro' ? 'pro' : 'basic' }),
         })
           .then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
           .then(function (result) {
@@ -325,6 +333,7 @@
       });
     }
   </script>
+  <script src="wb-strings.js"></script>
   <script src="i18n.js"></script>
 </body>
 </html>

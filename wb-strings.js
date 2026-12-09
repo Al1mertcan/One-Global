@@ -789,7 +789,8 @@ window.ONE_I18N_EXTRA = {
   "photoLockText": "Yemeğinin fotoğrafını çek, kalorisini otomatik tahmin edelim.",
   "photoSoon": "Yakında",
   "photoPackUnit": "fotoğraf / ay",
-  "photoLockNote": "Aylık paketlerle açılacak. Kullanımına göre paketini seçersin; hakkın her ay yenilenir."
+  "photoLockNote": "Aylık paketlerle açılacak. Kullanımına göre paketini seçersin; hakkın her ay yenilenir.",
+  "planCurrencyFixed": "Ödeme, bulunduğun ülkenin para biriminden yapılır:"
  },
  "en": {
   "habHeader": "Habits",
@@ -1580,6 +1581,7 @@ window.ONE_I18N_EXTRA = {
   "photoLockText": "Take a photo of your meal and we'll estimate its calories.",
   "photoSoon": "Soon",
   "photoPackUnit": "photos / month",
-  "photoLockNote": "Coming with monthly packs. Choose the pack that fits your use; your allowance renews every month."
+  "photoLockNote": "Coming with monthly packs. Choose the pack that fits your use; your allowance renews every month.",
+  "planCurrencyFixed": "Payment is made in your country's currency:"
  }
 };
