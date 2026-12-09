@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="native.js"></script>
+  <script src="engage.js"></script>
   <script src="profile.js"></script>
   <title>Asistan — Hemcan</title>
 
@@ -1005,6 +1006,7 @@
         var sEl = document.getElementById('water-streak');
         if (sEl) sEl.textContent = streak >= 2 ? trv('waterStreak', { n: streak }, '🔥 ' + streak) : '';
         var aEl = document.getElementById('water-avg');
+        if (window.ONE_ENGAGE && aEl) window.ONE_ENGAGE.setShare(aEl, 'water', streak >= 2 ? streak : 0);
         if (aEl) aEl.textContent = trv('waterAvg', { v: fmtL(Math.round(sumMl / 7)) }, '') + ' · ' + trv('waterGoalMetDays', { n: met }, '');
       }
 
@@ -1059,7 +1061,7 @@
         if (reached) st.congrats = true;
         save(st);
         render();
-        if (reached) notifyGoal();
+        if (reached) { notifyGoal(); if (window.ONE_ENGAGE) window.ONE_ENGAGE.milestone('water'); }
       }
       function undo() {
         var st = load();
@@ -1151,6 +1153,7 @@
         document.getElementById('steps-meta').textContent = (n * 0.00075).toFixed(2) + ' km · ' + Math.round(n * 0.03) + ' kcal';
         document.getElementById('steps-bar').style.width = Math.min(100, n / GOAL * 100) + '%';
         document.getElementById('steps-done').classList.toggle('hidden', n < GOAL);
+        if (window.ONE_ENGAGE) { window.ONE_ENGAGE.setShare(document.getElementById('steps-done'), 'steps', n >= GOAL ? n : 0); if (n >= GOAL) window.ONE_ENGAGE.milestone('steps'); }
       }
       function loadSteps() {
         if (!N || !N.stepsSupported || !N.stepsSupported()) return;

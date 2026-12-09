@@ -120,6 +120,7 @@
     g.appendChild(stat(t('voStatDue'), due.length, due.length ? 'text-chart5' : ''));
     g.appendChild(stat(t('voStatStreak'), streak(), 'text-success'));
     view.appendChild(g);
+    if (window.ONE_ENGAGE) window.ONE_ENGAGE.setShare(g, 'vocab', streak() >= 2 ? streak() : 0);
 
     var act = WB.el('div', 'mt-3 space-y-2');
     if (!T.ids.length && !done) {
@@ -255,6 +256,7 @@
     view.appendChild(k);
     view.appendChild(btn(t('voBackHome'), 'mt-3 bg-primary text-primary-foreground', renderHome));
     WB.vibrate([40, 40, 80]);
+    if (window.ONE_ENGAGE && quizKind === 'new') window.ONE_ENGAGE.milestone('vocab');
   }
 
   window.addEventListener('one-lang-changed', function () { if (mode === 'home') renderHome(); else if (mode === 'learn') renderCard(); });

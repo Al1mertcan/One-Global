@@ -1,4 +1,4 @@
-const CACHE_NAME = 'one-shell-v42';
+const CACHE_NAME = 'one-shell-v43';
 // Not: büyük ses kayıtları (sounds/*.mp3) kurulumda indirilmez; ilk dinlenişte önbelleğe alınır (aşağıdaki genel kural).
 const APP_SHELL = [
   './',
@@ -35,6 +35,7 @@ const APP_SHELL = [
   './tesbih.js',
   './kelimeogren.html',
   './kelimeogren.js',
+  './engage.js',
   './kelimeogren-data.js',
   './sesli.html',
   './sesli.js',
