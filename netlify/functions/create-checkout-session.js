@@ -9,7 +9,8 @@
 // notunu göstermeye devam eder — yani anahtar eklenene kadar hiçbir şey
 // bozulmaz, kullanıcı yanıltılmaz.
 //
-// POST /api/create-checkout-session { id, currency, plan: 'basic' | 'pro' }
+// GET  /api/create-checkout-session -> { country, currency }   (arayüz, fiyatı hangi para biriminde göstereceğini buradan öğrenir)
+// POST /api/create-checkout-session { id, plan: 'basic' | 'pro' }   (para birimi İSTEMCİDEN ALINMAZ; isteğin geldiği ülkeden sunucu belirler)
 //   -> { url }               (Stripe Checkout sayfasına yönlendirme adresi)
 //
 // "Ayda sadece 1 birim" fiyatlandırma modeli, Stripe'ın `price_data` ile
@@ -61,13 +62,37 @@ function proUnits(base, cur) {
   return ZERO_DECIMAL_CURRENCIES.has(cur) ? Math.ceil(v) : v;
 }
 
+const COUNTRY_TO_CURRENCY = require('./_country-currency');
+
+// İsteğin geldiği ülke (ISO-2). Netlify, IP'den bulduğu ülkeyi `x-nf-geo` başlığında (base64 JSON) verir.
+function countryOf(event) {
+  const h = (event && event.headers) || {};
+  try {
+    const g = h['x-nf-geo'];
+    if (g) {
+      const j = JSON.parse(Buffer.from(g, 'base64').toString('utf8'));
+      if (j && j.country && typeof j.country.code === 'string' && /^[A-Za-z]{2}$/.test(j.country.code)) return j.country.code.toUpperCase();
+    }
+  } catch (e) { /* aşağıdaki yedeğe geç */ }
+  const c = h['x-country'] || h['cf-ipcountry'];
+  return typeof c === 'string' && /^[A-Za-z]{2}$/.test(c) ? c.toUpperCase() : null;
+}
+// Ödeme para birimi = ülkenin para birimi. Ülke bulunamazsa ya da listede yoksa USD (herkese tek fiyat; yerel indirim yok).
+function currencyFor(country) { return (country && COUNTRY_TO_CURRENCY[country]) || 'USD'; }
+exports.countryOf = countryOf;
+exports.currencyFor = currencyFor;
+
 exports.handler = async (event) => {
   const corsHeaders = {
     'Access-Control-Allow-Origin': '*',
     'Access-Control-Allow-Headers': 'Content-Type',
-    'Access-Control-Allow-Methods': 'POST, OPTIONS',
+    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
   };
   if (event.httpMethod === 'OPTIONS') return { statusCode: 204, headers: corsHeaders, body: '' };
+  if (event.httpMethod === 'GET') {
+    const country = countryOf(event);
+    return { statusCode: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }, body: JSON.stringify({ country, currency: currencyFor(country) }) };
+  }
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, headers: corsHeaders, body: JSON.stringify({ error: 'Sadece POST desteklenir.' }) };
   }
@@ -92,15 +117,13 @@ exports.handler = async (event) => {
     return { statusCode: 400, headers: corsHeaders, body: JSON.stringify({ error: 'Geçersiz istek gövdesi.' }) };
   }
 
-  const { id, currency } = payload;
+  const { id } = payload;
   const plan = payload.plan === 'pro' ? 'pro' : 'basic';
   if (!id || typeof id !== 'string') {
     return { statusCode: 400, headers: corsHeaders, body: JSON.stringify({ error: 'id zorunludur.' }) };
   }
-  const cur = (typeof currency === 'string' && currency.trim() ? currency.trim() : 'USD').toUpperCase();
-  if (!/^[A-Z]{3}$/.test(cur)) {
-    return { statusCode: 400, headers: corsHeaders, body: JSON.stringify({ error: 'Geçersiz para birimi kodu.' }) };
-  }
+  // Para birimi istemciden alınmaz: herkes kendi ülkesinin para biriminden öder (en ucuz para birimini seçme hilesini önler).
+  const cur = currencyFor(countryOf(event));
 
   try {
     const Stripe = require('stripe');
