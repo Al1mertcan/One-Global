@@ -96,17 +96,23 @@ function entitlement(user, sub, now = Date.now()) {
 //  - 'trial' : ücretsiz deneme süresi içinde                  -> günde TRIAL_DAILY fotoğraf
 //  - 'none'  : diğer durumlar (temel plan, süresi bitmiş)     -> fotoğraflı kalori kapalı
 // Sayıların varsayılanı kodda; PHOTO_KCAL_TRIAL_DAILY / PHOTO_KCAL_PRO_MONTHLY ile değiştirilebilir.
+// Paket adı -> ayda fotoğraf hakkı (satış: 100 -> 30 TL, 150 -> 40 TL, 200 -> 50 TL).
+const PHOTO_PACKS = { foto100: 100, foto150: 150, foto200: 200 };
 function photoAccess(user, sub, now = Date.now()) {
   const intEnv = (n, d) => { const v = parseInt(process.env[n], 10); return v > 0 ? v : d; };
   const trialEndsAt = user.trialStartedAt + TRIAL_MS;
-  if (sub && sub.status === 'active' && (!sub.expiresAt || now < sub.expiresAt) && sub.plan === 'pro') {
-    return { tier: 'pro', monthly: intEnv('PHOTO_KCAL_PRO_MONTHLY', 100), trialEndsAt };
+  if (sub && sub.status === 'active' && (!sub.expiresAt || now < sub.expiresAt)) {
+    // Kalori Pro fotoğraf paketleri (aylık hak). Satış fiyatı mağazada (Play Billing / App Store) tanımlanır;
+    // sunucu yalnızca abonelik kaydındaki paket adından aylık hakkı okur. Sayılar kodda sabittir (kullanıcı değiştiremez).
+    const pack = PHOTO_PACKS[sub.plan];
+    if (pack) return { tier: 'pro', monthly: pack, pack: sub.plan, trialEndsAt };
+    if (sub.plan === 'pro') return { tier: 'pro', monthly: intEnv('PHOTO_KCAL_PRO_MONTHLY', 100), trialEndsAt };
   }
   if (now < trialEndsAt) return { tier: 'trial', daily: intEnv('PHOTO_KCAL_TRIAL_DAILY', 3), trialEndsAt };
   return { tier: 'none', trialEndsAt };
 }
 
 module.exports = {
-  photoAccess, SESSION_TTL_MS, TRIAL_MS, CORS, reply, notConfigured, secret, normalizeEmail, validEmail, emailKey, codeHash,
+  PHOTO_PACKS, photoAccess, SESSION_TTL_MS, TRIAL_MS, CORS, reply, notConfigured, secret, normalizeEmail, validEmail, emailKey, codeHash,
   signSession, verifySession, bearer, getClientIp, findUserByEmail, createUser, entitlement, safeEqual,
 };
