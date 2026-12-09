@@ -117,11 +117,7 @@
         </div>
       </section>
 
-      <section class="mt-6">
-        <p class="flex items-center gap-1.5 text-[11px] leading-5 text-muted-foreground">
-          <iconify-icon icon="lucide:map-pin" class="text-sm text-primary"></iconify-icon>
-          <span><span data-i18n="planCurrencyFixed">Ödeme, bulunduğun ülkenin para biriminden yapılır:</span> <strong id="currency-label" class="text-foreground"></strong></span>
-        </p>
+      <section class="mt-2">
         <select id="currency-select" class="hidden" style="display:none" disabled aria-hidden="true" tabindex="-1"></select>
       </section>
 
@@ -136,16 +132,37 @@
             </span>
             <span class="shrink-0 text-right"><span id="price-basic" class="block font-heading text-base font-bold text-primary">$1</span><span class="block text-[10px] text-muted-foreground" data-i18n="planPerMonth">/ ay</span></span>
           </button>
-          <button type="button" role="radio" aria-checked="false" data-plan="pro" class="plan-card flex w-full items-center gap-3 rounded-[20px] border border-border bg-card p-4 text-left">
+        </div>
+        <div id="pack-wrap" style="display:none" class="mt-3">
+          <p class="mb-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground" data-i18n="planPackTitle">İstersen ekle: fotoğraftan kalori</p>
+        <div id="pack-cards" class="grid gap-3" style="display:none">
+          <button type="button" role="radio" aria-checked="false" data-plan="foto100" class="plan-card flex w-full items-center gap-3 rounded-[20px] border border-border bg-card p-4 text-left">
             <span class="plan-dot flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 border-border"><span class="h-2.5 w-2.5 rounded-full bg-transparent"></span></span>
             <span class="min-w-0 flex-1">
-              <span class="flex flex-wrap items-center gap-2"><span class="font-heading text-sm font-semibold" data-i18n="planProName">Kalori Pro</span><span class="rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 text-[10px] font-bold text-accent" data-i18n="planProBadge">Fotoğraflı kalori</span></span>
-              <span class="mt-0.5 block text-[11px] leading-4 text-muted-foreground" data-i18n="planProDesc">Hemcan Plan + fotoğraftan kalori (ayda 300 fotoğraf)</span>
+              <span class="flex flex-wrap items-center gap-2"><span class="font-heading text-sm font-semibold" data-i18n="planPackName">Kalori Pro</span><span class="rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 text-[10px] font-bold text-accent" data-i18n="planPackSoon">Yakında</span></span>
+              <span class="mt-0.5 block text-[11px] leading-4 text-muted-foreground" data-i18n="planPack100Desc">Hemcan Plan'a ek: ayda 100 fotoğraf</span>
             </span>
-            <span class="shrink-0 text-right"><span id="price-pro" class="block font-heading text-base font-bold text-accent">$1.5</span><span class="block text-[10px] text-muted-foreground" data-i18n="planPerMonth">/ ay</span></span>
+            <span class="shrink-0 text-right"><span id="price-foto100" class="block font-heading text-base font-bold text-accent">+₺30</span><span class="block text-[10px] text-muted-foreground" data-i18n="planPerMonth">/ ay</span></span>
+          </button>
+          <button type="button" role="radio" aria-checked="false" data-plan="foto150" class="plan-card flex w-full items-center gap-3 rounded-[20px] border border-border bg-card p-4 text-left">
+            <span class="plan-dot flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 border-border"><span class="h-2.5 w-2.5 rounded-full bg-transparent"></span></span>
+            <span class="min-w-0 flex-1">
+              <span class="flex flex-wrap items-center gap-2"><span class="font-heading text-sm font-semibold" data-i18n="planPackName">Kalori Pro</span><span class="rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 text-[10px] font-bold text-accent" data-i18n="planPackSoon">Yakında</span></span>
+              <span class="mt-0.5 block text-[11px] leading-4 text-muted-foreground" data-i18n="planPack150Desc">Hemcan Plan'a ek: ayda 150 fotoğraf</span>
+            </span>
+            <span class="shrink-0 text-right"><span id="price-foto150" class="block font-heading text-base font-bold text-accent">+₺40</span><span class="block text-[10px] text-muted-foreground" data-i18n="planPerMonth">/ ay</span></span>
+          </button>
+          <button type="button" role="radio" aria-checked="false" data-plan="foto200" class="plan-card flex w-full items-center gap-3 rounded-[20px] border border-border bg-card p-4 text-left">
+            <span class="plan-dot flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 border-border"><span class="h-2.5 w-2.5 rounded-full bg-transparent"></span></span>
+            <span class="min-w-0 flex-1">
+              <span class="flex flex-wrap items-center gap-2"><span class="font-heading text-sm font-semibold" data-i18n="planPackName">Kalori Pro</span><span class="rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 text-[10px] font-bold text-accent" data-i18n="planPackSoon">Yakında</span></span>
+              <span class="mt-0.5 block text-[11px] leading-4 text-muted-foreground" data-i18n="planPack200Desc">Hemcan Plan'a ek: ayda 200 fotoğraf</span>
+            </span>
+            <span class="shrink-0 text-right"><span id="price-foto200" class="block font-heading text-base font-bold text-accent">+₺50</span><span class="block text-[10px] text-muted-foreground" data-i18n="planPerMonth">/ ay</span></span>
           </button>
         </div>
-        <p class="mt-2 text-[11px] leading-5 text-muted-foreground" data-i18n="planProWhy">Fotoğraf analizi her seferinde yapay zeka kullandığı için ayrı bir planda. Kullanmayacaksan Hemcan Plan yeterli.</p>
+        <p class="mt-2 text-[11px] leading-5 text-muted-foreground" data-i18n="planProWhy">Fotoğraf analizi her seferinde yapay zekâ kullandığı için ayrı pakettir. Kullanmayacaksan Hemcan Plan yeterli. Paketler çok yakında açılacak.</p>
+        </div>
       </section>
 
       <section class="mt-6 rounded-[22px] border border-border bg-card p-4">
@@ -183,7 +200,6 @@
         <span id="price-preview">— $1</span>
       </button>
       <p class="mt-3 text-center text-[11px] font-semibold text-success" data-i18n="planTrialLine">İlk 2 hafta ücretsiz. Sonrasında istediğin zaman iptal edebilirsin.</p>
-      <p class="mt-1.5 text-center text-[11px] text-muted-foreground" data-i18n="planTrialPhotoNote">Deneme süresince fotoğraflı kalori de açık (günde 3 fotoğraf).</p>
       <p id="plan-demo-note" class="mt-1.5 text-center text-[11px] text-muted-foreground" data-i18n="planDemoNote">Bu bir tasarım önizlemesidir — henüz gerçek ödeme alınmıyor.</p>
     </main>
   </div>
@@ -195,7 +211,9 @@
       var select = document.getElementById('currency-select');
       var pricePreview = document.getElementById('price-preview');
       var priceBasic = document.getElementById('price-basic');
-      var pricePro = document.getElementById('price-pro');
+      var packWrap = document.getElementById('pack-wrap');
+      var packCards = document.getElementById('pack-cards');
+      var PACKS = { foto100: 30, foto150: 40, foto200: 50 }; // yalnızca TRY, Hemcan Plan'a ek (aylık)
       var cards = document.querySelectorAll('.plan-card');
       window.__plan = 'basic';
       function fmt(n) { return String(Math.round(n * 100) / 100); }
@@ -248,10 +266,12 @@
         for (var i = 0; i < currencies.length; i++) if (currencies[i].code === select.value) { found = currencies[i]; break; }
         var sym = found ? found.symbol : '';
         var pBasic = found && api.getPrice ? api.getPrice(found.code) : 1;
-        var pPro = found && api.getProPrice ? api.getProPrice(found.code) : pBasic * 1.5;
+        var isTry = !!found && found.code === 'TRY';
+        if (packWrap) { packWrap.style.display = isTry ? '' : 'none'; if (packCards) packCards.style.display = isTry ? '' : 'none'; }
+        if (!isTry && PACKS[window.__plan] !== undefined) { setPlan('basic'); return; }
         if (priceBasic) priceBasic.textContent = sym + fmt(pBasic);
-        if (pricePro) pricePro.textContent = sym + fmt(pPro);
-        pricePreview.textContent = '— ' + sym + fmt(window.__plan === 'pro' ? pPro : pBasic);
+        var extra = isTry && PACKS[window.__plan] !== undefined ? PACKS[window.__plan] : 0;
+        pricePreview.textContent = '— ' + sym + fmt(pBasic + extra);
       }
       select.addEventListener('change', updatePreview);
       populate();
@@ -287,7 +307,7 @@
         fetch('/api/create-checkout-session', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ id: getSubId(), plan: window.__plan === 'pro' ? 'pro' : 'basic' }),
+          body: JSON.stringify({ id: getSubId(), plan: (window.__plan === 'foto100' || window.__plan === 'foto150' || window.__plan === 'foto200') ? window.__plan : 'basic' }),
         })
           .then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
           .then(function (result) {

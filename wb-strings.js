@@ -790,7 +790,14 @@ window.ONE_I18N_EXTRA = {
   "photoSoon": "Yakında",
   "photoPackUnit": "fotoğraf / ay",
   "photoLockNote": "Aylık paketlerle açılacak. Kullanımına göre paketini seçersin; hakkın her ay yenilenir.",
-  "planCurrencyFixed": "Ödeme, bulunduğun ülkenin para biriminden yapılır:"
+  "planCurrencyFixed": "Ödeme, bulunduğun ülkenin para biriminden yapılır:",
+  "planPackName": "Kalori Pro",
+  "planPackSoon": "Yakında",
+  "planPack100Desc": "Hemcan Plan'a ek: ayda 100 fotoğraf",
+  "planPack150Desc": "Hemcan Plan'a ek: ayda 150 fotoğraf",
+  "planPack200Desc": "Hemcan Plan'a ek: ayda 200 fotoğraf",
+  "planPackTitle": "İstersen ekle: fotoğraftan kalori",
+  "planProWhy": "Fotoğraf analizi her seferinde yapay zekâ kullandığı için ayrı pakettir. Kullanmayacaksan Hemcan Plan yeterli. Paketler çok yakında açılacak."
  },
  "en": {
   "habHeader": "Habits",
@@ -1582,6 +1589,13 @@ window.ONE_I18N_EXTRA = {
   "photoSoon": "Soon",
   "photoPackUnit": "photos / month",
   "photoLockNote": "Coming with monthly packs. Choose the pack that fits your use; your allowance renews every month.",
-  "planCurrencyFixed": "Payment is made in your country's currency:"
+  "planCurrencyFixed": "Payment is made in your country's currency:",
+  "planPackName": "Calorie Pro",
+  "planPackSoon": "Coming soon",
+  "planPack100Desc": "Add-on to Hemcan Plan: 100 photos / month",
+  "planPack150Desc": "Add-on to Hemcan Plan: 150 photos / month",
+  "planPack200Desc": "Add-on to Hemcan Plan: 200 photos / month",
+  "planPackTitle": "Optional add-on: calories from photos",
+  "planProWhy": "Photo analysis uses AI every time, so it's a separate add-on. If you won't use it, Hemcan Plan is enough. Packs open very soon."
  }
 };
