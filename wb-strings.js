@@ -781,7 +781,10 @@ window.ONE_I18N_EXTRA = {
   "seFwd15": "15 sn ileri",
   "sePlay": "Oynat",
   "sePause": "Duraklat",
-  "seSpeed": "Hız"
+  "seSpeed": "Hız",
+  "seSoonTitle": "Türkçe eserler ve kitaplar",
+  "seSoonText": "Çok yakında burada olacak.",
+  "seSoonBadge": "Yakında"
  },
  "en": {
   "habHeader": "Habits",
@@ -1564,6 +1567,9 @@ window.ONE_I18N_EXTRA = {
   "seFwd15": "Forward 15 s",
   "sePlay": "Play",
   "sePause": "Pause",
-  "seSpeed": "Speed"
+  "seSpeed": "Speed",
+  "seSoonTitle": "Turkish works and books",
+  "seSoonText": "Coming very soon.",
+  "seSoonBadge": "Soon"
  }
 };

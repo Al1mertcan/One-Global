@@ -51,6 +51,11 @@
     });
     view.appendChild(inp);
     var chips = WB.el('div', '-mx-1 mt-3 flex gap-2 overflow-x-auto px-1 pb-1'); chips.id = 'chips'; view.appendChild(chips);
+    var soon = WB.el('div', 'mt-3 flex items-center gap-3 rounded-[20px] border border-dashed border-chart5/50 bg-chart5/10 p-3');
+    var sic = WB.el('div', 'flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-chart5/20 text-chart5'); sic.appendChild(icon('hourglass')); soon.appendChild(sic);
+    var sm = WB.el('div', 'min-w-0 flex-1'); sm.appendChild(WB.el('p', 'text-sm font-bold', t('seSoonTitle'))); sm.appendChild(WB.el('p', 'text-[11px] text-muted-foreground', t('seSoonText'))); soon.appendChild(sm);
+    soon.appendChild(WB.el('span', 'shrink-0 rounded-full bg-chart5/20 px-2.5 py-1 text-[11px] font-bold text-chart5', t('seSoonBadge')));
+    view.appendChild(soon);
     var rows = WB.el('div', 'mt-2 space-y-2'); rows.id = 'rows'; view.appendChild(rows);
     renderRows();
   }
