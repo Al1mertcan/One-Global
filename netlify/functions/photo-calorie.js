@@ -3,7 +3,7 @@
 // yiyecek listesi + yaklaşık porsiyon/kalori döner. Fotoğraf HİÇBİR yerde saklanmaz,
 // günlüğe yazılmaz; yalnızca bu istek süresince bellekte durur.
 //
-// GÜVENLİK / MALİYET (varsayılan KAPALI):
+// GÜVENLİK / MALİYET (varsayılan KAPALI; ödeme açılana kadar kilitli — bkz. enabled()):
 // - Netlify ortam değişkeni PHOTO_KCAL_ENABLED=1 olmadıkça yapay zeka servisine HİÇBİR çağrı yapılmaz.
 // - ANTHROPIC_API_KEY yalnızca sunucuda durur (chat.js ile aynı anahtar).
 // - Kişi başı aylık hak: PHOTO_KCAL_MONTHLY_PER_USER (varsayılan 100). Yalnızca kayıtlı üyeler (one-members) kullanabilir.
@@ -61,7 +61,12 @@ async function resolveAccount(event) {
   const sub = await getStore('one-subscriptions').get(user.id, { type: 'json' });
   return { user, access: SES.photoAccess(user, sub) };
 }
-function enabled() { return process.env.PHOTO_KCAL_ENABLED === '1' && !!process.env.ANTHROPIC_API_KEY; }
+// KİLİT: Fotoğraflı kalori, ödeme (paywall) açılana kadar KAPALIDIR. PHOTO_KCAL_ENABLED=1 tek başına yetmez;
+// ayrıca PHOTO_KCAL_PAYWALL=1 (paketli satış) ya da bilinçli olarak PHOTO_KCAL_OPEN=1 (herkese ücretsiz) gerekir.
+function enabled() {
+  return process.env.PHOTO_KCAL_ENABLED === '1' && !!process.env.ANTHROPIC_API_KEY &&
+    (process.env.PHOTO_KCAL_PAYWALL === '1' || process.env.PHOTO_KCAL_OPEN === '1');
+}
 
 function buildPrompt(lang) {
   const language = LANG_NAMES[lang] || 'English';
