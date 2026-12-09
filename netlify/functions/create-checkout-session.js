@@ -10,7 +10,7 @@
 // bozulmaz, kullanıcı yanıltılmaz.
 //
 // GET  /api/create-checkout-session -> { country, currency }   (arayüz, fiyatı hangi para biriminde göstereceğini buradan öğrenir)
-// POST /api/create-checkout-session { id, plan: 'basic' | 'pro' }   (para birimi İSTEMCİDEN ALINMAZ; isteğin geldiği ülkeden sunucu belirler)
+// POST /api/create-checkout-session { id, plan: 'basic' | 'foto100' | 'foto150' | 'foto200' }   (para birimi İSTEMCİDEN ALINMAZ; isteğin geldiği ülkeden sunucu belirler)
 //   -> { url }               (Stripe Checkout sayfasına yönlendirme adresi)
 //
 // "Ayda sadece 1 birim" fiyatlandırma modeli, Stripe'ın `price_data` ile
@@ -53,14 +53,10 @@ const PRICE_OVERRIDES = {
   MWK: 10, HTG: 10, BOB: 10, MMK: 10, NGN: 10,
 };
 
-// Kalori Pro = temel plan x 1,5, TRY için 40 TL (fotoğraflı kalori dahil). Sıfır ondalıklı para birimlerinde yukarı yuvarlanır.
-// currencies.js'teki getProPrice ile birebir aynı tutulmalıdır.
-const PRO_OVERRIDES = { TRY: 40 }; // Türkiye: Kalori Pro 40 TL (currencies.js ile aynı)
-function proUnits(base, cur) {
-  if (PRO_OVERRIDES.hasOwnProperty(cur)) return PRO_OVERRIDES[cur];
-  const v = base * 1.5;
-  return ZERO_DECIMAL_CURRENCIES.has(cur) ? Math.ceil(v) : v;
-}
+// Kalori Pro fotoğraf paketleri: Hemcan Plan'a EK aylık paketler (yalnızca TRY).
+// Toplam = Hemcan Plan (TRY 20) + paket. Paket adları _session.js PHOTO_PACKS ile birebir aynı olmalıdır.
+const PHOTO_PACK_PRICES_TRY = { foto100: 30, foto150: 40, foto200: 50 };
+const PHOTO_PACK_COUNTS = { foto100: 100, foto150: 150, foto200: 200 };
 
 const COUNTRY_TO_CURRENCY = require('./_country-currency');
 
@@ -118,12 +114,15 @@ exports.handler = async (event) => {
   }
 
   const { id } = payload;
-  const plan = payload.plan === 'pro' ? 'pro' : 'basic';
+  const plan = Object.prototype.hasOwnProperty.call(PHOTO_PACK_PRICES_TRY, payload.plan) ? payload.plan : 'basic';
   if (!id || typeof id !== 'string') {
     return { statusCode: 400, headers: corsHeaders, body: JSON.stringify({ error: 'id zorunludur.' }) };
   }
   // Para birimi istemciden alınmaz: herkes kendi ülkesinin para biriminden öder (en ucuz para birimini seçme hilesini önler).
   const cur = currencyFor(countryOf(event));
+  if (plan !== 'basic' && cur !== 'TRY') {
+    return { statusCode: 400, headers: corsHeaders, body: JSON.stringify({ error: 'Fotoğraf paketleri şu an yalnızca Türkiye için.' }) };
+  }
 
   try {
     const Stripe = require('stripe');
@@ -131,8 +130,9 @@ exports.handler = async (event) => {
 
     const siteUrl = process.env.URL || process.env.DEPLOY_PRIME_URL || 'https://example.com';
     const basicUnits = PRICE_OVERRIDES.hasOwnProperty(cur) ? PRICE_OVERRIDES[cur] : 1;
-    const baseUnits = plan === 'pro' ? proUnits(basicUnits, cur) : basicUnits;
+    const baseUnits = basicUnits;
     const unitAmount = ZERO_DECIMAL_CURRENCIES.has(cur) ? baseUnits : Math.round(baseUnits * 100);
+    const packUnits = plan === 'basic' ? 0 : PHOTO_PACK_PRICES_TRY[plan];
 
     const session = await stripe.checkout.sessions.create({
       mode: 'subscription',
@@ -145,16 +145,26 @@ exports.handler = async (event) => {
             unit_amount: unitAmount,
             recurring: { interval: 'month' },
             product_data: {
-              name: plan === 'pro' ? 'Hemcan — Kalori Pro (aylık)' : 'Hemcan — Aylık Abonelik',
-              description: plan === 'pro'
-                ? 'Hemcan Plan + fotoğraflı kalori — ' + baseUnits + ' ' + cur + '/ay.'
-                : (PRICE_OVERRIDES.hasOwnProperty(cur)
-                  ? 'Aylık abonelik — ' + baseUnits + ' ' + cur + '.'
-                  : 'Dünyanın her yerinde, ayda sadece 1 birim.'),
+              name: 'Hemcan — Aylık Abonelik',
+              description: PRICE_OVERRIDES.hasOwnProperty(cur)
+                ? 'Aylık abonelik — ' + baseUnits + ' ' + cur + '.'
+                : 'Dünyanın her yerinde, ayda sadece 1 birim.',
             },
           },
           quantity: 1,
         },
+        ...(packUnits ? [{
+          price_data: {
+            currency: cur.toLowerCase(),
+            unit_amount: Math.round(packUnits * 100),
+            recurring: { interval: 'month' },
+            product_data: {
+              name: 'Hemcan — Kalori Pro (' + PHOTO_PACK_COUNTS[plan] + ' fotoğraf / ay)',
+              description: "Hemcan Plan'a ek: ayda " + PHOTO_PACK_COUNTS[plan] + ' fotoğraftan kalori — ' + packUnits + ' ' + cur + '/ay.',
+            },
+          },
+          quantity: 1,
+        }] : []),
       ],
       subscription_data: {
         trial_period_days: 14,
