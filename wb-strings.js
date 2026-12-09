@@ -784,7 +784,12 @@ window.ONE_I18N_EXTRA = {
   "seSpeed": "Hız",
   "seSoonTitle": "Türkçe eserler ve kitaplar",
   "seSoonText": "Çok yakında burada olacak.",
-  "seSoonBadge": "Yakında"
+  "seSoonBadge": "Yakında",
+  "photoLockTitle": "Fotoğraftan kalori · Kalori Pro",
+  "photoLockText": "Yemeğinin fotoğrafını çek, kalorisini otomatik tahmin edelim.",
+  "photoSoon": "Yakında",
+  "photoPackUnit": "fotoğraf / ay",
+  "photoLockNote": "Aylık paketlerle açılacak. Kullanımına göre paketini seçersin; hakkın her ay yenilenir."
  },
  "en": {
   "habHeader": "Habits",
@@ -1570,6 +1575,11 @@ window.ONE_I18N_EXTRA = {
   "seSpeed": "Speed",
   "seSoonTitle": "Turkish works and books",
   "seSoonText": "Coming very soon.",
-  "seSoonBadge": "Soon"
+  "seSoonBadge": "Soon",
+  "photoLockTitle": "Photo calories · Calorie Pro",
+  "photoLockText": "Take a photo of your meal and we'll estimate its calories.",
+  "photoSoon": "Soon",
+  "photoPackUnit": "photos / month",
+  "photoLockNote": "Coming with monthly packs. Choose the pack that fits your use; your allowance renews every month."
  }
 };
